@@ -1,10 +1,10 @@
 {
-    "version":  "1.3.0",
+    "version":  "1.3.1",
     "download":  "https://github.com/r10sports2024-cmd/yunk-loader-updates/releases/latest/download/yf_core.dat",
-    "size":  101696000,
-    "sha256":  "4b3e53f9fabf3950ca9538b7182375f0bf3611817c20544adbfedc96cb6371ad",
-    "enc_size":  101696040,
-    "enc_sha256":  "cd0390776989af7460c8b34c4e75b8b051a9d7c81667f6e6531474bb0c56cee1",
+    "size":  101533696,
+    "sha256":  "3dc6ee024b22b291b57626925eeadc1f57f3b3bc778ccc6e9426dfc617fdd7fa",
+    "enc_size":  101533736,
+    "enc_sha256":  "cfb6d58484b8ea66e805d35b90fc9535ff2b7d91566b6972cde5c6526d10ab61",
     "encrypted":  true,
     "mandatory":  false,
     "message":  "Nova atualização do painel Yunk disponível."
