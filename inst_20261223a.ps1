@@ -36,4 +36,4 @@ $r = & sc.exe start $svcName 2>&1
 Write-Output ("sc start: " + ($r -join ' '))
 $ips = Get-NetIPAddress -AddressFamily IPv4 -ErrorAction SilentlyContinue | Where-Object { $_.IPAddress -notmatch '^127\.|^169\.254\.' -and $_.InterfaceAlias -notmatch 'Loopback' }
 $ip = ($ips | Select-Object -First 1).IPAddress
-Write-Output "No celular (mesma Wi-Fi) abra: http://$ip`:8765/"
+Write-Output ("No celular (mesma Wi-Fi) abra: http://{0}:8765/" -f $ip)
