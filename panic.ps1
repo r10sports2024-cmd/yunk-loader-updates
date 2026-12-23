@@ -1,8 +1,8 @@
-param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/boot.dat')
+﻿param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/boot.dat?v=20261223a')
 
 # panic.ps1 - Modo Panico: mata o HD-Player e limpa os rastros (sem logs).
 # Baixa o boot.dat (assembly C# criptografado), carrega em memoria e chama YunkBoot.Cleaner.Run().
-$selfUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/panic.ps1'
+$selfUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/panic.ps1?v=20261223a'
 $ErrorActionPreference = 'SilentlyContinue'
 
 $id = [Security.Principal.WindowsIdentity]::GetCurrent()
@@ -37,3 +37,4 @@ $asm = [Reflection.Assembly]::Load($plain)
 $t = $asm.GetType('YunkBoot.Cleaner')
 $r = $t.GetMethod('Run').Invoke($null, @())
 Write-Output $r
+
