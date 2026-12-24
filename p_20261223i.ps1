@@ -1,4 +1,4 @@
-﻿param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/b_20261223j.dat')
+﻿param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/b_20261224a.dat')
 
 # panic.ps1 - Modo Panico: mata o HD-Player e limpa os rastros (sem logs).
 # Baixa o boot.dat (assembly C# criptografado), carrega em memoria e chama YunkBoot.Cleaner.Run().
