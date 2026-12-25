@@ -1,4 +1,4 @@
-param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/b_20261224f.dat')
+param([string]$BootUrl = 'https://raw.githubusercontent.com/r10sports2024-cmd/yunk-loader-updates/main/b_20261225a.dat')
 
 # start.ps1 - gatilho fileless: baixa o boot.dat (bootstrap C# criptografado), descriptografa
 # em memoria e executa. Sem arquivos .exe/.dll no disco e sem logs.
